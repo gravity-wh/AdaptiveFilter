@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/AdaptiveFilter/LMS_vivadotest/LMS_vivadotest.srcs/sources_1/imports/rtl/lms_filter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lms_filter
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/AdaptiveFilter/LMS_vivadotest/LMS_vivadotest.srcs/sources_1/imports/rtl/lms_update.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lms_update
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/AdaptiveFilter/LMS_vivadotest/LMS_vivadotest.srcs/sources_1/imports/fpga/tb/tb_lms_filter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_lms_filter

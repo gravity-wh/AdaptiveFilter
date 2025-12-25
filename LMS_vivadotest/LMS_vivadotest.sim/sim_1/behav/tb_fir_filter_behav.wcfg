@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_fir_filter_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_fir_filter" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="27.191283240 ms"></ZoomStartTime>
+      <ZoomEndTime time="37.111283241 ms"></ZoomEndTime>
+      <Cursor1Time time="34.371283240 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="223"></NameColumnWidth>
+      <ValueColumnWidth column_width="92"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="23" />
+   <wvobject fp_name="/tb_fir_filter/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/x_real_in" type="array">
+      <obj_property name="ElementShortName">x_real_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">x_real_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/x_imag_in" type="array">
+      <obj_property name="ElementShortName">x_imag_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">x_imag_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/valid_i" type="logic">
+      <obj_property name="ElementShortName">valid_i</obj_property>
+      <obj_property name="ObjectShortName">valid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/w_real" type="array">
+      <obj_property name="ElementShortName">w_real[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">w_real[0:3][15:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/w_imag" type="array">
+      <obj_property name="ElementShortName">w_imag[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">w_imag[0:3][15:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/w_real_flat" type="array">
+      <obj_property name="ElementShortName">w_real_flat[63:0]</obj_property>
+      <obj_property name="ObjectShortName">w_real_flat[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/w_imag_flat" type="array">
+      <obj_property name="ElementShortName">w_imag_flat[63:0]</obj_property>
+      <obj_property name="ObjectShortName">w_imag_flat[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/x_tap_real_flat" type="array">
+      <obj_property name="ElementShortName">x_tap_real_flat[63:0]</obj_property>
+      <obj_property name="ObjectShortName">x_tap_real_flat[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/x_tap_imag_flat" type="array">
+      <obj_property name="ElementShortName">x_tap_imag_flat[63:0]</obj_property>
+      <obj_property name="ObjectShortName">x_tap_imag_flat[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/y_real" type="array">
+      <obj_property name="ElementShortName">y_real[15:0]</obj_property>
+      <obj_property name="ObjectShortName">y_real[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/y_imag" type="array">
+      <obj_property name="ElementShortName">y_imag[15:0]</obj_property>
+      <obj_property name="ObjectShortName">y_imag[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/valid_o" type="logic">
+      <obj_property name="ElementShortName">valid_o</obj_property>
+      <obj_property name="ObjectShortName">valid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/x_tap_real" type="array">
+      <obj_property name="ElementShortName">x_tap_real[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">x_tap_real[0:3][15:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/x_tap_imag" type="array">
+      <obj_property name="ElementShortName">x_tap_imag[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">x_tap_imag[0:3][15:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/test_num" type="array">
+      <obj_property name="ElementShortName">test_num[31:0]</obj_property>
+      <obj_property name="ObjectShortName">test_num[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/pass_count" type="array">
+      <obj_property name="ElementShortName">pass_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pass_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/fail_count" type="array">
+      <obj_property name="ElementShortName">fail_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fail_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/expected_real" type="array">
+      <obj_property name="ElementShortName">expected_real[15:0]</obj_property>
+      <obj_property name="ObjectShortName">expected_real[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/expected_imag" type="array">
+      <obj_property name="ElementShortName">expected_imag[15:0]</obj_property>
+      <obj_property name="ObjectShortName">expected_imag[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fir_filter/L" type="array">
+      <obj_property name="ElementShortName">L[31:0]</obj_property>
+      <obj_property name="ObjectShortName">L[31:0]</obj_property>
+   </wvobject>
+</wave_config>

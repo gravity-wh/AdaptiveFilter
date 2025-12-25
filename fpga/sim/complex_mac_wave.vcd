@@ -1,0 +1,372 @@
+$date
+	Fri Nov 28 15:13:46 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_complex_mac $end
+$var wire 16 ! y_real [15:0] $end
+$var wire 16 " y_imag [15:0] $end
+$var wire 1 # done $end
+$var wire 1 $ busy $end
+$var parameter 16 % HALF $end
+$var parameter 16 & NEG_HALF $end
+$var parameter 32 ' NUM_TAPS $end
+$var parameter 16 ( ONE $end
+$var parameter 16 ) QUARTER $end
+$var reg 1 * clk $end
+$var reg 16 + exp_imag [15:0] $end
+$var reg 16 , exp_real [15:0] $end
+$var reg 1 - rst_n $end
+$var reg 1 . start $end
+$var integer 32 / error_count [31:0] $end
+$var integer 32 0 i [31:0] $end
+$scope module uut $end
+$var wire 1 * clk $end
+$var wire 1 - rst_n $end
+$var wire 1 . start $end
+$var wire 32 1 prod_rr [31:0] $end
+$var wire 32 2 prod_ri [31:0] $end
+$var wire 32 3 prod_ir [31:0] $end
+$var wire 32 4 prod_ii [31:0] $end
+$var wire 32 5 mult_real [31:0] $end
+$var wire 32 6 mult_imag [31:0] $end
+$var parameter 32 7 NUM_TAPS $end
+$var parameter 2 8 S_CALC $end
+$var parameter 2 9 S_DONE $end
+$var parameter 2 : S_IDLE $end
+$var reg 40 ; acc_imag [39:0] $end
+$var reg 40 < acc_real [39:0] $end
+$var reg 1 $ busy $end
+$var reg 1 # done $end
+$var reg 2 = state [1:0] $end
+$var reg 3 > tap_idx [2:0] $end
+$var reg 16 ? y_imag [15:0] $end
+$var reg 16 @ y_real [15:0] $end
+$upscope $end
+$scope task check_result $end
+$var reg 16 A diff_i [15:0] $end
+$var reg 16 B diff_r [15:0] $end
+$var reg 16 C exp_i [15:0] $end
+$var reg 16 D exp_r [15:0] $end
+$var reg 16 E got_i [15:0] $end
+$var reg 16 F got_r [15:0] $end
+$var integer 32 G err_cnt [31:0] $end
+$var integer 32 H test_num [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b0 :
+b10 9
+b1 8
+b100 7
+b1000000000000 )
+b100000000000000 (
+b100 '
+b1110000000000000 &
+b10000000000000 %
+$end
+#0
+$dumpvars
+bx H
+bx G
+bx F
+bx E
+bx D
+bx C
+bx B
+bx A
+b0 @
+b0 ?
+b0 >
+b0 =
+b0 <
+b0 ;
+b0 6
+b0 5
+b0 4
+b0 3
+b0 2
+b0 1
+b100 0
+b0 /
+0.
+0-
+bx ,
+bx +
+0*
+0$
+0#
+b0 "
+b0 !
+$end
+#5000
+1*
+#10000
+0*
+#15000
+1*
+#20000
+0*
+1-
+#25000
+1*
+#30000
+0*
+b0 +
+b100000000000000 ,
+b100000000000000000000000000 5
+b100000000000000000000000000 1
+b100 0
+#35000
+1$
+b1 =
+1.
+1*
+#40000
+0*
+#45000
+b1 >
+b100000000000000000000000000 <
+0.
+1*
+#50000
+0*
+#55000
+b10 >
+b1000000000000000000000000000 <
+1*
+#60000
+0*
+#65000
+b11 >
+b1100000000000000000000000000 <
+1*
+#70000
+0*
+#75000
+b10 =
+b10000000000000000000000000000 <
+1*
+#80000
+0*
+#85000
+b0 =
+0$
+1#
+b100000000000000 !
+b100000000000000 @
+1*
+#90000
+0*
+#95000
+0#
+b0 5
+b0 1
+b0 A
+b0 B
+b0 G
+b0 E
+b100000000000000 F
+b0 C
+b100000000000000 D
+b1 H
+1*
+#100000
+0*
+#105000
+1$
+b0 <
+b100000000000000000000000000 1
+b1000000000000000000000000000 5
+b100000000000000000000000000 4
+b100000000000000000000000000 2
+b0 6
+b100000000000000000000000000 3
+b0 >
+b1 =
+1.
+1*
+#110000
+0*
+#115000
+b1 >
+b1000000000000000000000000000 <
+0.
+1*
+#120000
+0*
+#125000
+b0 1
+b0 5
+b0 4
+b0 2
+b0 6
+b0 3
+b10 >
+b10000000000000000000000000000 <
+1*
+#130000
+0*
+#135000
+b11 >
+1*
+#140000
+0*
+#145000
+b10 =
+1*
+#150000
+0*
+#155000
+b0 =
+0$
+1#
+1*
+#160000
+0*
+#165000
+0#
+b10000000000000 +
+b0 ,
+b10 H
+1*
+#170000
+0*
+#175000
+1$
+b0 <
+b1000000000000000000000000000 6
+b1000000000000000000000000000 2
+b0 >
+b1 =
+1.
+1*
+#180000
+0*
+#185000
+b0 6
+b0 2
+b1 >
+b1000000000000000000000000000 ;
+0.
+1*
+#190000
+0*
+#195000
+b10 >
+1*
+#200000
+0*
+#205000
+b11 >
+1*
+#210000
+0*
+#215000
+b10 =
+1*
+#220000
+0*
+#225000
+b0 =
+0$
+1#
+b10000000000000 "
+b10000000000000 ?
+b0 !
+b0 @
+1*
+#230000
+0*
+#235000
+0#
+b0 +
+b1111000000000000 ,
+b10000000000000 E
+b0 F
+b10000000000000 C
+b0 D
+b11 H
+1*
+#240000
+0*
+#245000
+1$
+b0 ;
+b11111100000000000000000000000000 5
+b11111100000000000000000000000000 1
+b0 >
+b1 =
+1.
+1*
+#250000
+0*
+#255000
+b0 5
+b0 1
+b1 >
+b1111111111111100000000000000000000000000 <
+0.
+1*
+#260000
+0*
+#265000
+b10 >
+1*
+#270000
+0*
+#275000
+b11 >
+1*
+#280000
+0*
+#285000
+b10 =
+1*
+#290000
+0*
+#295000
+b0 =
+0$
+1#
+b0 "
+b0 ?
+b1111000000000000 !
+b1111000000000000 @
+1*
+#300000
+0*
+#305000
+0#
+b0 E
+b1111000000000000 F
+b0 C
+b1111000000000000 D
+b100 H
+1*
+#310000
+0*
+#315000
+1*
+#320000
+0*
+#325000
+1*
+#330000
+0*
+#335000
+1*
+#340000
+0*
+#345000
+1*
+#350000
+0*
+#355000
+1*

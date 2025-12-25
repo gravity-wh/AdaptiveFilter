@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_complex_mac_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_complex_mac" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="531.530 ns"></ZoomEndTime>
+      <Cursor1Time time="210.295 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="223"></NameColumnWidth>
+      <ValueColumnWidth column_width="96"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="18" />
+   <wvobject fp_name="/tb_complex_mac/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/busy" type="logic">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/x_real" type="array">
+      <obj_property name="ElementShortName">x_real[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">x_real[0:3][15:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/x_imag" type="array">
+      <obj_property name="ElementShortName">x_imag[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">x_imag[0:3][15:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/w_real" type="array">
+      <obj_property name="ElementShortName">w_real[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">w_real[0:3][15:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/w_imag" type="array">
+      <obj_property name="ElementShortName">w_imag[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">w_imag[0:3][15:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/y_real" type="array">
+      <obj_property name="ElementShortName">y_real[15:0]</obj_property>
+      <obj_property name="ObjectShortName">y_real[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/y_imag" type="array">
+      <obj_property name="ElementShortName">y_imag[15:0]</obj_property>
+      <obj_property name="ObjectShortName">y_imag[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/exp_real" type="array">
+      <obj_property name="ElementShortName">exp_real[15:0]</obj_property>
+      <obj_property name="ObjectShortName">exp_real[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/exp_imag" type="array">
+      <obj_property name="ElementShortName">exp_imag[15:0]</obj_property>
+      <obj_property name="ObjectShortName">exp_imag[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/NUM_TAPS" type="array">
+      <obj_property name="ElementShortName">NUM_TAPS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NUM_TAPS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/ONE" type="array">
+      <obj_property name="ElementShortName">ONE[15:0]</obj_property>
+      <obj_property name="ObjectShortName">ONE[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/HALF" type="array">
+      <obj_property name="ElementShortName">HALF[15:0]</obj_property>
+      <obj_property name="ObjectShortName">HALF[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_complex_mac/QUARTER" type="array">
+      <obj_property name="ElementShortName">QUARTER[15:0]</obj_property>
+      <obj_property name="ObjectShortName">QUARTER[15:0]</obj_property>
+   </wvobject>
+</wave_config>

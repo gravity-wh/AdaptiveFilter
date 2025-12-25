@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../2025.1/Vivado/data/rsb/busdef" \
+"../../../../LMS_vivadotest.srcs/sources_1/imports/rtl/complex_mac.v" \
+"../../../../LMS_vivadotest.srcs/sources_1/imports/rtl/delay_line.v" \
+"../../../../LMS_vivadotest.srcs/sources_1/imports/rtl/fir_filter.v" \
+"../../../../LMS_vivadotest.srcs/sources_1/imports/rtl/lms_filter.v" \
+"../../../../LMS_vivadotest.srcs/sources_1/imports/rtl/lms_update.v" \
+"../../../../LMS_vivadotest.srcs/sources_1/imports/fpga/tb/tb_lms_filter.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

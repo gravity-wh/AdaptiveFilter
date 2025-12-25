@@ -1,0 +1,50 @@
+Time resolution is 1 ps
+============================================
+    LMS Filter Top-Level Testbench
+    Filter Order L = 4
+============================================
+
+--- System Identification Test ---
+Target: h = [0.5, 0.25, 0.125, 0.0625]
+Step size mu = 0.1 (Q0.15: 3277)
+
+Sample  20: e=(  -453,     0), y=(  7125,     0)
+            w=[  6973,   4534,   1828,    -43]
+Sample  40: e=(  -465,     0), y=( -3154,     0)
+            w=[  8085,   3974,   1898,    933]
+Sample  60: e=(     2,     0), y=( -2616,     0)
+            w=[  8176,   4088,   2038,   1012]
+Sample  80: e=(     2,     0), y=(  2714,     0)
+            w=[  8192,   4096,   2047,   1024]
+Sample 100: e=(     0,     0), y=( 12125,     0)
+            w=[  8192,   4096,   2047,   1024]
+
+============================================
+    Results Analysis
+============================================
+
+Final weights vs Target:
+  w[0] =   8192, h[0] =   8192, diff =      0
+  w[1] =   4096, h[1] =   4096, diff =      0
+  w[2] =   2047, h[2] =   2048, diff =     -1
+  w[3] =   1024, h[3] =   1024, diff =      0
+
+MSE Statistics:
+  Early (samples 1-20):  29416740
+  Late  (samples 81-100): 1
+
+*** CONVERGENCE TEST PASSED ***
+    MSE reduced by factor > 4
+
+Weight Accuracy:
+  Max weight error: 1 (0.0001 in Q1.14)
+  Weight accuracy: GOOD (< 12.5% error)
+
+--- Freeze Test ---
+PASS: Weights unchanged when frozen
+
+============================================
+    LMS Filter Test Complete
+============================================
+$finish called at time : 21785 ns : File "E:/AdaptiveFilter/LMS_vivadotest/LMS_vivadotest.srcs/sources_1/imports/fpga/tb/tb_lms_filter.v" Line 370
+INFO: xsimkernel Simulation Memory Usage: 20192 KB (Peak: 20192 KB), Simulation CPU Usage: 16843 ms

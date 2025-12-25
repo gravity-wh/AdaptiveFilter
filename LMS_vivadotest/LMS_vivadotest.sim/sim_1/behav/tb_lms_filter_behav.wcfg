@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_lms_filter_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_lms_filter" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="10.554171909 ms"></ZoomStartTime>
+      <ZoomEndTime time="27.554171910 ms"></ZoomEndTime>
+      <Cursor1Time time="13.387505242 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="223"></NameColumnWidth>
+      <ValueColumnWidth column_width="92"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="35" />
+   <wvobject fp_name="/tb_lms_filter/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/x_real_in" type="array">
+      <obj_property name="ElementShortName">x_real_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">x_real_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/x_imag_in" type="array">
+      <obj_property name="ElementShortName">x_imag_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">x_imag_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/d_real_in" type="array">
+      <obj_property name="ElementShortName">d_real_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">d_real_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/d_imag_in" type="array">
+      <obj_property name="ElementShortName">d_imag_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">d_imag_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/valid_i" type="logic">
+      <obj_property name="ElementShortName">valid_i</obj_property>
+      <obj_property name="ObjectShortName">valid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/mu" type="array">
+      <obj_property name="ElementShortName">mu[15:0]</obj_property>
+      <obj_property name="ObjectShortName">mu[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/freeze" type="logic">
+      <obj_property name="ElementShortName">freeze</obj_property>
+      <obj_property name="ObjectShortName">freeze</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/y_real_out" type="array">
+      <obj_property name="ElementShortName">y_real_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">y_real_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/y_imag_out" type="array">
+      <obj_property name="ElementShortName">y_imag_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">y_imag_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/e_real_out" type="array">
+      <obj_property name="ElementShortName">e_real_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">e_real_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/e_imag_out" type="array">
+      <obj_property name="ElementShortName">e_imag_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">e_imag_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/valid_o" type="logic">
+      <obj_property name="ElementShortName">valid_o</obj_property>
+      <obj_property name="ObjectShortName">valid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/w_real_dbg_flat" type="array">
+      <obj_property name="ElementShortName">w_real_dbg_flat[63:0]</obj_property>
+      <obj_property name="ObjectShortName">w_real_dbg_flat[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/w_imag_dbg_flat" type="array">
+      <obj_property name="ElementShortName">w_imag_dbg_flat[63:0]</obj_property>
+      <obj_property name="ObjectShortName">w_imag_dbg_flat[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/w_real_dbg" type="array">
+      <obj_property name="ElementShortName">w_real_dbg[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">w_real_dbg[0:3][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/w_imag_dbg" type="array">
+      <obj_property name="ElementShortName">w_imag_dbg[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">w_imag_dbg[0:3][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/h_real" type="array">
+      <obj_property name="ElementShortName">h_real[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">h_real[0:3][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/h_imag" type="array">
+      <obj_property name="ElementShortName">h_imag[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">h_imag[0:3][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/x_delay_real" type="array">
+      <obj_property name="ElementShortName">x_delay_real[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">x_delay_real[0:3][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/x_delay_imag" type="array">
+      <obj_property name="ElementShortName">x_delay_imag[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">x_delay_imag[0:3][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/sample_count" type="array">
+      <obj_property name="ElementShortName">sample_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sample_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/lfsr" type="array">
+      <obj_property name="ElementShortName">lfsr[15:0]</obj_property>
+      <obj_property name="ObjectShortName">lfsr[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/feedback" type="logic">
+      <obj_property name="ElementShortName">feedback</obj_property>
+      <obj_property name="ObjectShortName">feedback</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/error_acc" type="array">
+      <obj_property name="ElementShortName">error_acc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">error_acc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/error_count" type="array">
+      <obj_property name="ElementShortName">error_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">error_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/d_calc_real" type="array">
+      <obj_property name="ElementShortName">d_calc_real[15:0]</obj_property>
+      <obj_property name="ObjectShortName">d_calc_real[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/d_calc_imag" type="array">
+      <obj_property name="ElementShortName">d_calc_imag[15:0]</obj_property>
+      <obj_property name="ObjectShortName">d_calc_imag[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/mse_early" type="array">
+      <obj_property name="ElementShortName">mse_early[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mse_early[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/mse_late" type="array">
+      <obj_property name="ElementShortName">mse_late[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mse_late[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/mse_count_early" type="array">
+      <obj_property name="ElementShortName">mse_count_early[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mse_count_early[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/mse_count_late" type="array">
+      <obj_property name="ElementShortName">mse_count_late[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mse_count_late[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lms_filter/L" type="array">
+      <obj_property name="ElementShortName">L[31:0]</obj_property>
+      <obj_property name="ObjectShortName">L[31:0]</obj_property>
+   </wvobject>
+</wave_config>
